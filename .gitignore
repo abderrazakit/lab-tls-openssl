@@ -1,0 +1,6 @@
+# Clés privées et numéros de série : jamais sur GitHub
+*.key
+*.srl
+
+# Secrets de session TLS (permettent de déchiffrer les captures)
+keys.log
